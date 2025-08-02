@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Grind - Vijayawada</title>
+    
+    <!-- Google Fonts for a nicer typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Embedded CSS -->
+    <style>
+        /* --- Reset and Basic Styles --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Navigation --- */
+        .main-header {
+            background: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #5a3e2b; /* Coffee brown color */
+            text-decoration: none;
+        }
+
+        .main-nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .main-nav a {
+            color: #343a40;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .main-nav a:hover {
+            color: #5a3e2b;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(rgba(90, 62, 43, 0.7), rgba(90, 62, 43, 0.7)), url('https://placehold.co/1200x600/a67c52/ffffff?text=Cozy+Cafe');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            text-align: center;
+            padding: 6rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e8a87c; /* Warm accent color */
+            color: #5a3e2b;
+            padding: 12px 25px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #d48c5e;
+        }
+
+        /* --- Content Sections --- */
+        .content-section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .content-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #5a3e2b;
+        }
+        
+        .content-section .lead {
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+            font-size: 1.1rem;
+        }
+
+        /* --- Menu Grid --- */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            text-align: left;
+            margin-top: 3rem;
+        }
+        
+        .menu-item {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .menu-item h3 {
+            color: #5a3e2b;
+            margin-bottom: 0.5rem;
+        }
+        
+        .menu-item .price {
+            font-weight: 600;
+            color: #e8a87c;
+        }
+
+        /* --- Footer --- */
+        .main-footer {
+            background: #343a40;
+            color: #f8f9fa;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        
+        .main-footer p {
+            margin: 0;
+        }
+        
+        .main-footer .location-info {
+            font-size: 0.9rem;
+            color: #ced4da;
+            margin-top: 0.5rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .main-header .container {
+                flex-direction: column;
+            }
+            .main-nav ul {
+                margin-top: 1rem;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">The Daily Grind</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Welcome Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Your Perfect Cup of Coffee Awaits</h1>
+            <p>Experience the finest handcrafted coffee in the heart of Vijayawada.</p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2>Our Story</h2>
+            <p class="lead">Founded in 2024, The Daily Grind is more than just a place to grab a coffee. It's a community hub where friends meet, ideas are born, and the best local beans are brewed to perfection. We believe in quality, comfort, and the power of a great cup of coffee.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="content-section" style="background-color: #fff;">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Classic Espresso</h3>
+                    <p>A rich and aromatic shot of pure coffee bliss.</p>
+                    <p class="price">₹120</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Creamy Cappuccino</h3>
+                    <p>Perfectly balanced espresso, steamed milk, and a layer of foam.</p>
+                    <p class="price">₹180</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Iced Americano</h3>
+                    <p>Espresso shots topped with cold water and served over ice.</p>
+                    <p class="price">₹160</p>
+                </div>
+                 <div class="menu-item">
+                    <h3>Chocolate Croissant</h3>
+                    <p>Flaky, buttery pastry with a rich dark chocolate filling.</p>
+                    <p class="price">₹150</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 The Daily Grind. All Rights Reserved.</p>
+            <p class="location-info">Vijayawada, Andhra Pradesh, India</p>
+            <p class="location-info">Page generated on: Thursday, July 31, 2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
